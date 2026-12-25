@@ -3,27 +3,28 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Auto Check Center, smog check and auto repair in Irvine, CA</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='50 172 174 152'%3E%3Cpath fill='%23cb2231' d='M56 226C62 220 72 217 81 220C99 232 117 251 132 270C150 240 175 209 206 180C213 173 224 180 218 189C190 229 160 278 139 317C137 322 131 322 128 317C108 287 82 258 57 235C53 232 53 229 56 226Z'/%3E%3C/svg%3E">
-<meta name="theme-color" content="#9c958a">
+<meta name="theme-color" content="#434448">
 <meta name="description" content="STAR certified smog check and auto repair at 51 Auto Center Drive in Irvine, California. Smog check $37.00 with coupon, state certificate included. No appointment needed.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap">
 <style>
-/* The page is the front of the shop: its gray wall, the sign on the wall, the burgundy beam below it, and the car in the bay. All colors are measured in the photo of the storefront */
-:root{color-scheme:light;--wall:#c5c1ba;--shade:#9c958a;--joint:#afa99f;--beam:#844957;--board:#f2f6fa;--blue:#0b4bc0;--deep:#083a99;--red:#cb2231;--ink:#0b1d3f;--soft:#38415a;
+/* The front of the shop in smoky gray: the sign, the burgundy beam below it, and the car in the bay. Sign and beam are measured in the photo of the storefront.
+   On the gray, text is pale and what can be pressed looks like the sign: a pale board with blue letters. On a pale board (coupon, picked part) text is navy and the main button blue */
+:root{color-scheme:dark;--wall:#55565a;--shade:#434448;--joint:rgb(255 255 255/.24);--beam:#844957;--board:#f2f6fa;--blue:#0b4bc0;--deep:#083a99;--red:#cb2231;--ink:#0b1d3f;--soft:#38415a;--text:#f5f7f9;--quiet:#d6d9dd;
  --bh:10px;--hh:86px;--col:44%;--offer:112px;--load:0;--slide:.95s cubic-bezier(.6,0,.2,1);--gw:calc(56vw + 1px);--gh:calc(100svh - var(--hh));--in:max(5vw,18px);--gap:clamp(22px,3vw,52px);
  /* A phone can enlarge all text by --tz. Body text follows in full, buttons by 60%, headings and bars by a third, so nothing runs into its neighbor */
  --tz:1;--ez:1;--mid:calc((1 + (var(--tz) - 1)*.6)/var(--tz));--big:calc((1 + (var(--tz) - 1)*.35)/var(--tz))}
 *,::before,::after{box-sizing:border-box}*{min-width:0}
 html{scroll-padding-top:var(--hh);background:var(--wall);overflow-anchor:none}@supports(-webkit-touch-callout:none){html{-webkit-text-size-adjust:100%}}
-body{margin:0;color:var(--ink);font:400 18px/1.5 "Mona Sans","Helvetica Neue",Arial,sans-serif;font-variant-ligatures:no-common-ligatures;overflow-x:clip}
+body{margin:0;color:var(--text);font:400 18px/1.5 "Mona Sans","Helvetica Neue",Arial,sans-serif;font-variant-ligatures:no-common-ligatures;overflow-x:clip}
 h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}ul{list-style:none}
 a{color:inherit;text-underline-offset:4px}button,input{font:inherit;color:inherit}fieldset{margin:0;padding:0;border:0}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+:focus-visible{outline:3px solid var(--text);outline-offset:3px}
 /* Headings are set wide, like the name on the back of a car: first what it is, in bold, then what it costs */
 h1,h2,#tot{font-stretch:114%;font-weight:620;letter-spacing:-.028em;line-height:1.04;text-wrap:balance}h1 span{white-space:nowrap}p{text-wrap:pretty}
 h1{font-size:calc(clamp(34px,4.55vw,84px)*var(--big))}h2{font-size:calc(clamp(32px,4vw,72px)*var(--big))}h2 span{display:block;font-weight:380}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:8px 30px;border:0;border-radius:28px;font-weight:600;font-size:calc(18px*var(--mid));line-height:1.2;text-align:center;text-decoration:none;background:var(--blue);color:#fff;cursor:pointer;transition:background .2s,border-radius .25s}
-.btn.alt{background:var(--board);color:var(--ink)}.btn:active{border-radius:14px}@media(hover:hover){.btn:hover{background:var(--deep)}.btn.alt:hover{background:#fff}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:8px 30px;border:0;border-radius:28px;font-weight:600;font-size:calc(18px*var(--mid));line-height:1.2;text-align:center;text-decoration:none;background:var(--board);color:var(--blue);cursor:pointer;transition:background .2s,border-radius .25s}
+.btn.alt{background:rgb(255 255 255/.17);color:var(--text)}.btn:active{border-radius:14px}@media(hover:hover){.btn:hover{background:#fff}.btn.alt:hover{background:rgb(255 255 255/.27)}}
 .open b{font-weight:620}
 
 header{position:fixed;inset:0 0 auto;z-index:20;background:var(--shade);border-bottom:var(--bh) solid var(--beam)}
@@ -33,7 +34,7 @@ header>div{display:flex;align-items:center;gap:22px;height:calc(var(--hh) - var(
 .intro .sign .tick{opacity:0}.ready:not(.intro) .sign .tick{animation:draw .7s cubic-bezier(.3,.7,.3,1) .15s backwards}@keyframes draw{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
 header .open{font-size:16px;white-space:nowrap}header .btn{min-height:48px;padding:0 24px;font-size:17px;white-space:nowrap}
 /* Music on or off, within reach on every screen */
-.snd{display:grid;place-items:center;flex:none;width:48px;height:48px;padding:0;border:0;border-radius:24px;background:none;color:var(--ink);cursor:pointer;transition:background .2s}@media(hover:hover){.snd:hover{background:rgb(255 255 255/.28)}}.snd svg{grid-area:1/1;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.snd>:first-child{display:none}.snd[aria-pressed=true]>:first-child{display:block}.snd[aria-pressed=true]>:last-child{display:none}
+.snd{display:grid;place-items:center;flex:none;width:48px;height:48px;padding:0;border:0;border-radius:24px;background:none;color:var(--text);cursor:pointer;transition:background .2s}@media(hover:hover){.snd:hover{background:rgb(255 255 255/.14)}}.snd svg{grid-area:1/1;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}.snd>:first-child{display:none}.snd[aria-pressed=true]>:first-child{display:block}.snd[aria-pressed=true]>:last-child{display:none}
 
 /* The car has its own pane. Text never enters it */
 #film{position:relative;padding-top:var(--hh)}
@@ -61,32 +62,32 @@ html.intro:not(.shown) #view{background:#8a7672 50% calc(var(--sky)/2 - 39px - .
 #scenes{position:relative;width:var(--col);transition:opacity .5s}.intro #scenes{opacity:0}
 .scene{min-height:112vh;scroll-margin-top:var(--lead,calc(-6vh - 42px));display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:40px var(--gap) 40px var(--in)}
 .scene:is(:first-child,:last-child){min-height:calc(100svh - var(--hh));scroll-margin-top:0}
-.scene>p{margin-top:24px;font-size:20px;max-width:32ch;color:var(--soft);text-wrap:balance}.scene>.btn{margin-top:32px}#hello>.open{display:none}#hello>.rated{margin-top:26px;font-size:16.5px;max-width:none}.rated a{white-space:nowrap}
+.scene>p{margin-top:24px;font-size:20px;max-width:32ch;color:var(--quiet);text-wrap:balance}.scene>.btn{margin-top:32px}#hello>.open{display:none}#hello>.rated{margin-top:26px;font-size:16.5px;max-width:none}.rated a{white-space:nowrap}
 /* The parts, as a menu made of words. The picked one stands on a board like the sign */
 #pp{width:calc(100% + 18px);margin:26px 0 0 -18px}
-#pp button{display:flex;flex-wrap:wrap;gap:0 16px;align-items:baseline;width:100%;min-height:48px;padding:9px 18px;border:0;border-radius:14px;background:none;text-align:left;font-weight:500;font-size:calc(21px*var(--mid));line-height:1.4;cursor:pointer;transition:background .2s}@media(hover:hover){#pp button:hover{background:rgb(255 255 255/.3)}}
+#pp button{display:flex;flex-wrap:wrap;gap:0 16px;align-items:baseline;width:100%;min-height:48px;padding:9px 18px;border:0;border-radius:14px;background:none;text-align:left;font-weight:500;font-size:calc(21px*var(--mid));line-height:1.4;cursor:pointer;transition:background .2s,color .2s}@media(hover:hover){#pp button:hover{background:rgb(255 255 255/.1)}}
 /* a price goes under its name only where the longest word leaves it no room */
-#pp span,details li span,#hrs dt{flex:1 1 auto;width:min-content}#pp :is(b,i){display:none}#pp button[aria-pressed=true]{background:var(--board);font-weight:620}#pp [aria-pressed=true] :is(b,i){display:block}#pp b{font-weight:620;white-space:nowrap}#pp small{font-size:.78em;font-weight:400}#pp i{flex:1 0 100%;font-style:normal;font-weight:400;font-size:calc(16px*var(--mid));color:var(--soft)}
+#pp span,details li span,#hrs dt{flex:1 1 auto;width:min-content}#pp :is(b,i){display:none}#pp button[aria-pressed=true]{background:var(--board);color:var(--ink);font-weight:620}#pp [aria-pressed=true] :is(b,i){display:block}#pp b{font-weight:620;white-space:nowrap}#pp small{font-size:.78em;font-weight:400}#pp i{flex:1 0 100%;font-style:normal;font-weight:400;font-size:calc(16px*var(--mid));color:var(--soft)}
 
 /* Below the car: what on the left, the answer on the right, on the same two columns */
 main>section{position:relative;z-index:4;background:var(--wall);display:grid;grid-template-columns:var(--col) minmax(0,1fr)}
-main>section>div:first-child{padding:0 var(--gap) 0 var(--in)}main>section>div>p{margin-top:20px;max-width:30ch;color:var(--soft)}
+main>section>div:first-child{padding:0 var(--gap) 0 var(--in)}main>section>div>p{margin-top:20px;max-width:30ch;color:var(--quiet)}
 #prices{padding-top:clamp(90px,10vw,160px)}#faq{padding-block:clamp(72px,8vw,128px)}
 .list{padding-right:var(--in)}details{border-top:2px solid var(--joint)}details:last-child{border-bottom:2px solid var(--joint)}
 summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;padding:12px 0;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}h3{font-weight:560;font-size:calc(22px*var(--mid));line-height:1.25;letter-spacing:-.01em}
-summary i{flex:none;position:relative;width:20px;height:20px}summary i::before,summary i::after{content:"";position:absolute;inset:0;margin:auto;width:18px;height:2.6px;background:var(--ink);transition:transform .3s}summary i::after{transform:rotate(90deg)}[open]>summary i::after{transform:none}
-details ul{padding-bottom:20px}details li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;padding:6px 0;line-height:1.35;color:var(--soft)}li b{flex:none;color:var(--ink);font-weight:600}li b small{font-size:.88em;font-weight:400}details p{padding:0 40px 24px 0;max-width:62ch;color:var(--soft)}details ul+p{margin-top:-10px}
+summary i{flex:none;position:relative;width:20px;height:20px}summary i::before,summary i::after{content:"";position:absolute;inset:0;margin:auto;width:18px;height:2.6px;background:var(--text);transition:transform .3s}summary i::after{transform:rotate(90deg)}[open]>summary i::after{transform:none}
+details ul{padding-bottom:20px}details li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;padding:6px 0;line-height:1.35;color:var(--quiet)}li b{flex:none;color:var(--text);font-weight:600}li b small{font-size:.88em;font-weight:400}details p{padding:0 40px 24px 0;max-width:62ch;color:var(--quiet)}details ul+p{margin-top:-10px}
 
 #visit{align-items:center}#visit img{display:block;width:100%;height:clamp(420px,46vw,820px);object-fit:cover;object-position:38% 0}#visit .btn{margin-top:32px}
-#hrs{margin-top:26px;max-width:22em}#hrs div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;padding:4px 0;color:var(--soft)}#hrs .now{color:var(--ink);font-weight:620}
-body>footer{position:relative;z-index:4;display:grid;grid-template-columns:var(--col) minmax(0,1fr);gap:16px 0;padding:34px 0 40px;font-size:15px;line-height:1.5;color:var(--soft)}body>footer p{padding:0 var(--gap) 0 var(--in)}body>footer p+p{padding:0 var(--in) 0 0}
+#hrs{margin-top:26px;max-width:22em}#hrs div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;padding:4px 0;color:var(--quiet)}#hrs .now{color:var(--text);font-weight:620}
+body>footer{position:relative;z-index:4;display:grid;grid-template-columns:var(--col) minmax(0,1fr);gap:16px 0;padding:34px 0 40px;font-size:15px;line-height:1.5;color:var(--quiet)}body>footer p{padding:0 var(--gap) 0 var(--in)}body>footer p+p{padding:0 var(--in) 0 0}
 
 /* The coupon, ready to show at the counter */
-dialog{width:min(520px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 32px);margin:auto;padding:0;border:0;border-radius:28px;background:var(--board);color:var(--ink);overflow:auto;overscroll-behavior:contain}dialog::backdrop{background:rgb(30 25 22/.6)}
+dialog{width:min(520px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 32px);margin:auto;padding:0;border:0;border-radius:28px;background:var(--board);color:var(--ink);color-scheme:light;overflow:auto;overscroll-behavior:contain}dialog::backdrop{background:rgb(30 25 22/.6)}
 dialog>div{position:relative;padding:28px clamp(18px,5vw,32px) 30px}dialog>div>svg{display:block;height:34px;width:auto;margin-left:-3px}dialog [stroke]{stroke:var(--board)}dialog h2{margin-top:22px;font-size:calc(26px*var(--big))}dialog p{margin-top:18px;line-height:1.45;color:var(--soft)}
 #x{position:absolute;right:clamp(8px,3vw,20px);top:20px;width:48px;height:48px;border:0;border-radius:24px;background:none;display:grid;place-items:center;cursor:pointer}#x svg{width:24px;height:24px;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;fill:none}@media(hover:hover){#x:hover{background:#dfe6ef}}
 #veh{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px}#veh legend{position:absolute;opacity:0}#veh input{position:absolute;opacity:0}#veh label{display:flex;align-items:center;min-height:54px;padding:8px 16px;border-radius:14px;background:#dfe6ef;font-weight:560;font-size:calc(16.5px*var(--mid));line-height:1.2;cursor:pointer;transition:background .2s,color .2s}#veh label:has(:checked){background:var(--ink);color:#fff}#veh label:has(:focus-visible){outline:3px solid var(--blue);outline-offset:2px}
-#total{margin-top:24px;color:var(--ink)}#tot{display:block;margin-bottom:8px;font-size:calc(clamp(60px,16vw,88px)*var(--big));letter-spacing:-.045em;line-height:.95;color:var(--blue)}.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}dialog .btn{flex:1 1 auto;padding:8px 20px}dialog .btn.alt{background:#dfe6ef}
+#total{margin-top:24px;color:var(--ink)}#tot{display:block;margin-bottom:8px;font-size:calc(clamp(60px,16vw,88px)*var(--big));letter-spacing:-.045em;line-height:.95;color:var(--blue)}.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}dialog .btn{flex:1 1 auto;padding:8px 20px;background:var(--blue);color:#fff}dialog .btn.alt{background:#dfe6ef;color:var(--ink)}@media(hover:hover){dialog .btn:hover{background:var(--deep)}dialog .btn.alt:hover{background:#d2dbe7}}dialog :focus-visible{outline-color:var(--blue)}
 
 /* Phones: calling and driving in are always one thumb away */
 #bar{display:none}
@@ -100,7 +101,7 @@ dialog>div{position:relative;padding:28px clamp(18px,5vw,32px) 30px}dialog>div>s
  header{position:absolute}header :is(.btn,.snd,.open),#offer{display:none}header>div{padding-inline:24px}.sign{margin-right:0;padding:6px 18px 7px 16px}.sign svg{height:min(31px,7.6vw)}
  #pane{top:0;margin-left:0;height:calc(var(--ph) + var(--steps));margin-bottom:0;background:var(--wall)}#view{inset:0 0 var(--steps);padding-bottom:8px}.intro #view{inset:0;padding-bottom:50px}.flat #view,html:not(.shown,.intro) #view{background:#8a7672 center/cover no-repeat}html.intro:not(.shown) #view{background:#8a7672 50% calc(50% - 25px)/100% auto no-repeat}
  .intro #scenes{opacity:1}#load{left:16px;bottom:14px;width:28px;height:28px}#skip{right:14px;bottom:6px}#view::after{height:84px}html:not(.intro) #view::after{display:none}
- #steps{inset:auto 0 0;height:var(--steps);padding:0 8px;gap:0;justify-content:space-between;--mark:var(--beam)}.intro #steps{transform:translateY(100%)}#steps a{height:auto;padding:0 10px;color:var(--ink);font-size:calc(clamp(13.5px,(100vw - 90px)/19.5,17px)/var(--tz))}#steps a::after{inset:auto 10px 7px}#steps a:focus-visible{outline-color:var(--blue)}
+ #steps{inset:auto 0 0;height:var(--steps);padding:0 8px;gap:0;justify-content:space-between}.intro #steps{transform:translateY(100%)}#steps a{height:auto;padding:0 10px;font-size:calc(clamp(13.5px,(100vw - 90px)/19.5,17px)/var(--tz))}#steps a::after{inset:auto 10px 7px}
  .scene,.scene:is(:first-child,:last-child){min-height:calc(100svh - var(--ph) - var(--steps) - var(--bar));padding:18px 18px 40px;justify-content:flex-start;scroll-margin-top:0}
  h1,h2,#tot{font-stretch:108%}h1{font-size:calc(clamp(30px,8.6vw,48px)*var(--big))}h2{font-size:calc(clamp(28px,8vw,46px)*var(--big))}
  .scene>p{margin-top:14px;font-size:17.5px}.scene>.btn{width:100%;margin-top:18px}#hello>.open{margin-top:16px}#hello>.rated{margin-top:4px;font-size:17.5px}
